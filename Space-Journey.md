@@ -1,1 +1,1 @@
-![](<a href='https://www.casimages.com/i/210217111333814173.jpg.html' title='Mon image'>Lien vers mon image</a> )
+https://www.casimages.com/i/210217111333814173.jpg.html
