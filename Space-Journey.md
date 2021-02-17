@@ -1,1 +1,1 @@
-![]([URL=https://www.casimages.com/i/210217111333814173.jpg.html][IMG]https://nsa40.casimages.com/img/2021/02/17/mini_210217111333814173.jpg[/IMG][/url])
+![](https://www.casimages.com/i/210217111333814173.jpg.html)
